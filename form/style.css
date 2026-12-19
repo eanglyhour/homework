@@ -1,0 +1,59 @@
+
+body {
+    background: #f4f6fb;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-weight: 700;
+    color: #172554;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    border-bottom: 1px solid #eee;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.form-control,
+.form-select {
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.table th {
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.table td {
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+#formSection {
+    display: none;
+}
+
+.status-active {
+    color: #198754;
+    font-weight: 600;
+}
+
+.status-inactive {
+    color: #dc3545;
+    font-weight: 600;
+}
